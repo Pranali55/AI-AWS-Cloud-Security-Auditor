@@ -1,0 +1,1 @@
+fastapi>=0.115,<1.0\nuvicorn[standard]>=0.30,<1.0\nboto3>=1.34,<2.0\npydantic>=2.7,<3.0\nopenai>=1.40,<3.0\npytest>=8.0\nhttpx>=0.27\n

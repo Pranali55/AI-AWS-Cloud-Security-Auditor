@@ -1,0 +1,7 @@
+def run_mock(region):
+    return [
+    {"check_id":"S3-003","title":"S3 bucket policy may be public","severity":"Critical","resource":"training-public-assets","description":"Illustrative mock finding: bucket policy is reported public.","recommendation":"Review bucket policy and remove unintended public principals or actions.","source":"mock"},
+    {"check_id":"IAM-001","title":"IAM user has no MFA device","severity":"High","resource":"demo-operator","description":"Illustrative mock finding: no MFA device is associated.","recommendation":"Require MFA and prefer centralized identity federation.","source":"mock"},
+    {"check_id":"EC2-001","title":"SSH port open to the internet","severity":"Critical","resource":"sg-0example123","description":"Illustrative mock finding: TCP port 22 allows 0.0.0.0/0.","recommendation":"Restrict SSH to approved source CIDRs or use managed access.","source":"mock"},
+    {"check_id":"CT-002","title":"CloudTrail trail is not logging","severity":"High","resource":region,"description":"Illustrative mock finding: logging is disabled.","recommendation":"Enable logging and verify delivery and retention.","source":"mock"},
+    {"check_id":"S3-002","title":"S3 default encryption not confirmed","severity":"Medium","resource":"training-archive","description":"Illustrative mock finding: encryption configuration is absent.","recommendation":"Configure default server-side encryption.","source":"mock"}]
